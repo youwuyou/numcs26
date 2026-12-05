@@ -21,9 +21,9 @@
 
   #page-heading(
     "serie-11",
-    [Serie11: Nichtlineare Ausgleichsrechnung],
+    [Serie11: Lineare Ausgleichsrechnung mit linearen Nebenbedingungen],
     icon: code-expert,
-    href: "https://expert.ethz.ch/print/NumINFK/AS26/9reaA5PGimjRyNeww",
+    href: "https://expert.ethz.ch/print/NumINFK/AS26/3LnMmk9QqCYEThR5K",
   )
 
   #divider()

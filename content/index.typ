@@ -259,7 +259,7 @@
           [Ausgleichsrechnung mit Nebenbedingung],
           [30.11.2026],
           "8.2",
-          focus: custom-focus([Serie 11: Nichtlineare Ausgleichsrechnung], "8.2"),
+          focus: custom-focus([Serie 11: Lineare Ausgleichsrechnung mit linearen Nebenbedingungen], "8.2"),
         )
         #week-row(
           [12],
@@ -268,7 +268,8 @@
           "12",
           [Gewöhnliche Differentialgleichungen],
           [07.12.2026],
-          "9.1", "9.2", "9.3", "9.4", "9.5", focus: [-],
+          "9.1", "9.2", "9.3", "9.4", "9.5",
+          focus: custom-focus([Serie 12: Gewöhnliche Differentialgleichungen], "9.1", "9.2", "9.3"),
         )
         #row(
           [13],
