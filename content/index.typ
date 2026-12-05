@@ -263,8 +263,8 @@
         )
         #week-row(
           [12],
-          [30.11.2026],
-          [03.12.2026],
+          link("https://video.ethz.ch/lectures/d-math/2026/autumn/401-0663-00L/v/GAfrI-oztwZ")[30.11.2026],
+          link("https://video.ethz.ch/lectures/d-math/2026/autumn/401-0663-00L/v/JoNwc0hF6n2")[03.12.2026],
           "12",
           [Gewöhnliche Differentialgleichungen],
           [07.12.2026],
