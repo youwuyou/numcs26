@@ -255,7 +255,7 @@ Note that, with the row index $alpha_(1)$ and the column index $alpha_(2)$ both 
 
 #divider()
 
-=== Tensor Products of Quadrature Rules and Sparse Grids
+=== ⋆ Tensor Products of Quadrature Rules and Sparse Grids
 
 So far, we set up the preliminaries to describe a multivariate polynomial. More specifically, we saw how the tensor product uses $d$ univariate functions to construct a $d$-variate function.
 
