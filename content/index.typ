@@ -271,20 +271,22 @@
           "9.1", "9.2", "9.3", "9.4", "9.5",
           focus: custom-focus([Serie 12: Gewöhnliche Differentialgleichungen], "9.1", "9.2", "9.3"),
         )
-        #row(
+        #week-row(
           [13],
-          [07.12.2026],
-          [10.12.2026],
-          [-],
-          [-],
-          muted-ticket([No tutorial]),
+          link("https://video.ethz.ch/lectures/d-math/2026/autumn/401-0663-00L/v/Cu9gYav5gbJ")[07.12.2026],
+          link("https://video.ethz.ch/lectures/d-math/2026/autumn/401-0663-00L/v/BVv4oSoOvOh")[10.12.2026],
+          none,
+          [Outlook: Deep Neural Networks],
+          [14.12.2026],
+          "8.3",
+          focus: custom-focus([Outlook: Deep Neural Networks], "8.3"),
         )
         #row(
           [14],
-          [14.12.2026],
-          [17.12.2026],
           [-],
-          [Rückblick and mock exam],
+          [-],
+          [-],
+          [Keine Vorlesung & #extra-section-link("https://expert.ethz.ch/print/NumINFK/AS26/XaJwBFKLMPwgpLmzb")[freiwillige Probeprüfung]],
           muted-ticket([No tutorial]),
         )
       ]
